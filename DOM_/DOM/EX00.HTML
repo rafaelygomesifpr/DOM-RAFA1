@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM e Formulários</title>
+    <link rel="stylesheet" href="ESTILO.CSS">
+    <script type="text/javascript" src="js/ex00.js"></script>
+    <script type="text/javascript" src="js/ex03.js"></script>
+    <script type="text/javascript" src="js/ex04.js"></script>
+    <script type="text/javascript" src="js/ex05.js"></script>
+  
+    
+</head>
+<body>
+        <h1>DOM e Formulários</h1>
+        <h2>DOM</h2>
+        <p>
+            DOM - Data Object Model é uma API(Application Programming Interface) que visa simplificar a forma de acessar a estrutura de um documento HTML. Facilitando criar, modificar, adicionar, retirar e manipular elementos HTML.
+        </p>
+        <H2>Formulários</H2>
+        <p>São elementos HTML que possibilita a interação do úsuario com a pagina web. Como exemplo temos caixas de texto, botões, caixas de seleção dentre outros. As tags form, label, imput, são tags de elemntos de formulários.
+             </p>
+            <h2>Exemplo</h2>
+        <p>
+            Construa uma interface para que sejam digitados dois números e somados.
+        </p>
+        <p>
+            <label for="primeirovalor">Digite o valor: </label>
+            <input type="text" id="primeirovalor"><br><br>
+
+            <label for="segundovalor">Digite o valor: </label>
+            <input type="text" id="segundovalor"><br>
+
+            <input type="button" id="btnsomar" value="SOMAR" onclick="somar()">
+            <input type="button" id="btnsubtrair" value="SUBTRAIR" onclick="subtrair()">
+            <input type="button" id="btnmultiplicar" value="MULTIPLICAR" onclick="multiplicar()">            
+            <input type="button" id="btndividir" value="DIVIDIR" onclick="dividir()">
+            <div id="resultadosoma">
+
+            </div>
+            <div id="resultadosub">
+
+            </div>
+            <div id="resultadomult">
+
+            </div>
+            <div id="resultadodiv">
+
+            </div>
+        </p>
+    
+</body>
+</html>

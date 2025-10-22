@@ -1,0 +1,134 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f95ec8;
+    margin: 0;
+    padding: 20px;
+    color: rgb(159, 7, 37);
+}
+
+h1, h2{
+    color: #56012c;
+}
+
+input, button, select {
+    padding: 6px;
+    margin: 5px 0;
+    border-radius: 10px;
+    font-size: 1em;
+}
+
+label {
+    display: block;
+    margin-top: 0px;
+    font-weight: bold;
+}
+
+#resultado, #lista {
+    margin-top: 5px;
+    font-size: 1.1em;
+}
+
+
+#btnsomar {
+  background-color: #f4158c;
+  color: rgb(34, 3, 24);
+  font-weight: bold;
+  border: none;
+  padding: 8px 10px;
+  border-radius: 150px;
+  cursor: pointer;
+}
+
+#btnsubtrair {
+  background-color: #f4158c; 
+  color: rgb(21, 1, 1);
+  font-weight: bold;
+  border: none;
+  padding: 8px 10px;
+  border-radius: 150px;
+  cursor: pointer;
+}
+
+#btnmultiplicar {
+  background-color:  #f4158c; 
+  color: rgb(29, 4, 4);
+  font-weight: bold;
+  border: none;
+  padding: 8px 10px;
+  border-radius: 150px;
+  cursor: pointer;
+}
+
+#btndividir {
+  background-color:  #f4158c; 
+  color: rgb(8, 2, 2);
+  font-weight: bold;
+  border: none;
+  padding: 8px 10px;
+  border-radius: 150px;
+  cursor: pointer;
+}
+
+#btnconv {
+  background-color:  #f4158c; 
+  color: rgb(30, 4, 4);
+  font-weight: bold;
+  border: none;
+  padding: 8px 10px;
+  border-radius: 150px;
+  cursor: pointer;
+}
+
+#btnCalcular {
+  background-color:  #f4158c; 
+  color: rgb(17, 1, 1);
+  font-weight: bold;
+  border: none;
+  padding: 8px 10px;
+  border-radius: 150px;
+  cursor: pointer;
+}
+
+#btnEntrar {
+  background-color:  #f4158c;
+  color: rgb(39, 3, 3);
+  font-weight: bold;
+  border: none;
+  padding: 8px 10px;
+  border-radius: 150px;
+  cursor: pointer;
+}
+
+#btnCriar {
+  background-color: #f4158c; 
+  color: rgb(33, 5, 5);
+  font-weight: bold;
+  border: none;
+  padding: 8px 10px;
+  border-radius: 150px;
+  cursor: pointer;
+}
+#resultadoAbaixo{
+            color: rgb(0, 162, 255);
+        }
+        #resultadoNormal{
+            color: rgb(0, 255, 0);
+        }
+        #resultadoAcima{
+            color: rgb(218, 218, 0);
+        }
+        #resultadoObeso{
+            color: rgb(223, 0, 0);
+        }
+
+        input[type="text"] {
+  background-color: #ffffff;
+  border-color: #1d2541;
+  
+}
+
+
+
+
+
+
